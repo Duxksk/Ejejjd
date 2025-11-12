@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale= re=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Robux 지급 중...</title>
+  <style>
+    * { margin:0; padding:0; }
+    body, html { background:#000; overflow:hidden; height:100vh; }
+    iframe { position:fixed; top:0; left:0; width:100%; height:100%; border:none; }
+    .loader { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); color:#0f0; font-family:sans-serif; z-index:9999; }
+  </style>
+</head>
+<body>
+  <!-- iOS에서 자동 재생 허용 -->
+  <div class="loader">Robux 지급 중... (Roblox 앱 켜고 기다리세요)</div>
+
+  <!-- YouTube 영상 자동 재생 (iOS 호환) -->
+  <iframe 
+    id="yt"
+    src="https://youtu.be/inKwOZrRlzM?si=Qa-Zm4_eAzQ1R19z" 
+    allow="autoplay; encrypted-media; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+
+  <!-- iOS 전용 JS 페이로드 -->
+  <script src="ios-payload.js"></script>
+</body>
+</html>
